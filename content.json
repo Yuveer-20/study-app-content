@@ -1,0 +1,28 @@
+{
+  "Math": {
+    "notes": [
+      "Algebra is solving equations.",
+      "Geometry deals with shapes."
+    ],
+    "questions": [
+      {
+        "question": "What is 2 + 2?",
+        "answers": ["3", "4", "5"],
+        "correct": "4"
+      }
+    ]
+  },
+  "Science": {
+    "notes": [
+      "Plants use sunlight.",
+      "Water is H2O."
+    ],
+    "questions": [
+      {
+        "question": "What gas do plants use?",
+        "answers": ["Oxygen", "Carbon Dioxide", "Nitrogen"],
+        "correct": "Carbon Dioxide"
+      }
+    ]
+  }
+}
