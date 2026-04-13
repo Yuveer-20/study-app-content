@@ -26,3 +26,32 @@
     ]
   }
 }
+
+{
+  "Math": {
+    "notes": [
+      "Multiplication is repeated addition.",
+      "Division splits numbers into equal parts."
+    ],
+    "questions": [
+      {
+        "question": "What is 6 × 7?",
+        "answers": [36, 42, 48],
+        "correct": 42
+      }
+    ]
+  },
+  "Science": {
+    "notes": [
+      "Plants use carbon dioxide.",
+      "Photosynthesis produces oxygen."
+    ],
+    "questions": [
+      {
+        "question": "What gas do plants absorb?",
+        "answers": ["Oxygen", "Carbon Dioxide", "Hydrogen"],
+        "correct": "Carbon Dioxide"
+      }
+    ]
+  }
+}
